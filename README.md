@@ -1,8 +1,4 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,100:24243e&height=240&section=header&text=KENGSIRO&fontColor=ffffff&fontSize=78&fontAlignY=38&animation=fadeIn&desc=A%20story%20written%20in%20blocks%20and%20code&descColor=a78bfa&descAlignY=60&descSize=20" alt="KengSiro header" width="100%" />
-
-<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=4000&pause=800&color=94A3B8&center=true&vCenter=true&width=520&lines=A+KENGSIRO+PRODUCTION;IN+ASSOCIATION+WITH+THE+WEB3+COMMUNITY;PRESENTED+IN+GLORIOUS+MONOSPACE" alt="Title card" />
 
