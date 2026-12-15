@@ -1,7 +1,4 @@
 
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=4000&pause=800&color=94A3B8&center=true&vCenter=true&width=520&lines=A+KENGSIRO+PRODUCTION;IN+ASSOCIATION+WITH+THE+WEB3+COMMUNITY;PRESENTED+IN+GLORIOUS+MONOSPACE" alt="Title card" />
-
 ```
 ██╗  ██╗███████╗███╗   ██╗ ██████╗ ███████╗██╗██████╗  ██████╗ 
 ██║ ██╔╝██╔════╝████╗  ██║██╔════╝ ██╔════╝██║██╔══██╗██╔═══██╗
