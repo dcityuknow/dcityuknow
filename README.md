@@ -109,13 +109,6 @@
 
 <br/>
 
-## 🏆 &nbsp;AWARDS
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=dcityuknow&theme=onedark&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="Trophies" />
-
-</div>
 
 <br/>
 
